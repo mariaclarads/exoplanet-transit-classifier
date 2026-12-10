@@ -1,4 +1,5 @@
 Exoplanet Transit Classifier
+
 Can we tell real planets from false positives using only a star's light curve? An end-to-end data science pipeline on NASA TESS data: download → clean → detect transits with Box Least Squares → engineer physics-based features → classify with LightGBM, validated without letting the same star leak between train and test.
 
 🚧 Status: work in progress. This README is updated as each stage is built. Results below will only be filled in with numbers from real data.
